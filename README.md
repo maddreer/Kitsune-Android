@@ -2,9 +2,9 @@
 
 **If you liked the [PC version](https://github.com/maddreer/Dynamio-Install), guess what? It's now on Android!**
 
-[![Kitsune for Android, a preview of the video](pictures/preview.webp)](https://github.com/maddreer/Kitsune-Android/blob/builds/Kitsune-promo.mp4)
+[![Kitsune for Android, a preview of the video](pictures/preview.webp)](https://cdn.jsdelivr.net/gh/maddreer/Kitsune-Android@builds/Kitsune-promo.mp4)
 
-**[Watch the whole video with sound](https://github.com/maddreer/Kitsune-Android/blob/builds/Kitsune-promo.mp4)** (38 seconds)
+**[Watch the whole video with sound](https://cdn.jsdelivr.net/gh/maddreer/Kitsune-Android@builds/Kitsune-promo.mp4)** (38 seconds)
 
 A home screen for Android phones and foldables: six styles, an app list with folders, websites next to your apps, weather and music.
 
