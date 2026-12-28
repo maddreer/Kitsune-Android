@@ -1,0 +1,8 @@
+{
+  "build": 13,
+  "version": "2.2",
+  "file": "Kitsune-2.2.apk",
+  "size": 377920,
+  "sha256": "1c559d0981ba345bded242d3eb6f4dd54d15570b7d8a73d9300e4200ab4ad796",
+  "notes": "- Kitsune updates itself from GitHub: Kitsune settings, Updates.\n- Icons show right away after the phone was asleep.\n- Home screens can be added, removed and moved."
+}

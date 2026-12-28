@@ -1,0 +1,34 @@
+# Kitsune for Android
+
+A home screen for Android phones and foldables: six styles, an app list with folders, websites next to your apps, weather and music.
+
+This page holds the **finished app only**; the source is private.
+
+## Download
+
+**[Download Kitsune.apk](https://raw.githubusercontent.com/maddreer/Kitsune-Android/builds/Kitsune.apk)**
+
+1. Open the file on your phone. Android asks once whether your browser may install apps.
+2. Press the home key and choose Kitsune.
+
+You only download it once. After that Kitsune updates itself: **Kitsune settings > Updates**.
+
+Needs Android 8 or newer.
+
+![The six styles](pictures/styles.jpg)
+
+![Folded and unfolded](pictures/fold.jpg)
+
+![The app list](pictures/apps.jpg)
+
+*Pictures show an example phone.*
+
+## Good to know
+
+- This is a test version.
+- It can copy the folders and websites of a Samsung home screen. For that it asks for Android's Accessibility permission, and switches itself off when it is done.
+- It goes online for the weather (Open-Meteo), the icons of websites you add, and updates from this page. There are no ads and no accounts.
+
+## Thanks
+
+Styles after [inir-niri](https://github.com/Elvislrd/inir-niri), [end4pC](https://github.com/pctrade/end4pC), [caelestia-dots/shell](https://github.com/caelestia-dots/shell) and [minflair](https://github.com/t4lentles5/minflair). Icons: Solar by 480 Design (CC BY 4.0) and Material Symbols by Google (Apache 2.0). Lettering: Google Sans Flex (Open Font License 1.1). Weather: Open-Meteo (CC BY 4.0).
