@@ -1,8 +1,8 @@
 {
-  "build": 15,
-  "version": "2.4",
-  "file": "Kitsune-2.4.apk",
-  "size": 377920,
-  "sha256": "3fb4ad2222129e2692e28a6148fb0f29baabd15bc232eb231ddad9c8cccd96de",
-  "notes": "- New: a Google search bar on the home screen, with its own look in every style. Type, speak or use the camera.\n- Hold it to move it. Turn it off in Kitsune settings, under On the home screen."
+  "build": 16,
+  "version": "2.5",
+  "file": "Kitsune-2.5.apk",
+  "size": 636427,
+  "sha256": "8a3d45a7b1a1166e2c74169672a92b87d4b67711c31da178defed0c93e1cb9e1",
+  "notes": "- New style: Coast. Dusk at the beach, with a car radio, a sunset clock, and a little town that grows with the music.\n- New wallpaper: Beach.\n- Turn it on under Styles."
 }
