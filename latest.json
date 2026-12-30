@@ -1,8 +1,8 @@
 {
-  "build": 14,
-  "version": "2.3",
-  "file": "Kitsune-2.3.apk",
+  "build": 15,
+  "version": "2.4",
+  "file": "Kitsune-2.4.apk",
   "size": 377920,
-  "sha256": "696c7e933da80f353f8549b4ee5e277a68b09b8b5513cc0ecb3f4e8ed2acb50e",
-  "notes": "- The dock has no empty space any more, and its icons are full size again.\n- The dock holds up to 7 apps.\n- In the app list, drag an app to the bottom to put it in the dock.\n- Notification dots fit small icons.\n- Copying from Samsung no longer mixes up the recent apps with the home screen."
+  "sha256": "3fb4ad2222129e2692e28a6148fb0f29baabd15bc232eb231ddad9c8cccd96de",
+  "notes": "- New: a Google search bar on the home screen, with its own look in every style. Type, speak or use the camera.\n- Hold it to move it. Turn it off in Kitsune settings, under On the home screen."
 }
